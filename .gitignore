@@ -1,0 +1,8 @@
+myblogenv/
+__pycache__/
+db.sqlite3
+*.pyc
+.vscode/
+.idea/
+*.log
+.DS_Store
